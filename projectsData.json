@@ -1,57 +1,81 @@
 [
   {
     "name": "iAgent",
-    "category": "AI & applications",
+    "category": "Conversational applications",
+    "tagline": "A complete foundation for streaming conversations.",
+    "text": "A multilingual chat application that connects a React interface with dedicated NestJS services, persistent conversations, and a shared TypeScript workspace.",
     "stack": [
-      "TypeScript",
       "React",
       "NestJS",
-      "Nx"
+      "Nx",
+      "MongoDB"
     ],
-    "text": "A full-stack chat application designed around streaming conversations, multilingual interfaces, and reusable services. React powers the interface; NestJS services handle conversation storage and response streaming.",
+    "highlights": [
+      "Streaming responses with Server-Sent Events",
+      "English, Hebrew, and Arabic with RTL support",
+      "Separate services for chat storage and response streaming"
+    ],
     "sourceUrl": "https://github.com/morbargig/iAgent",
-    "art": "chat",
-    "siteUrl": "https://morbargig.github.io/iAgent/"
+    "siteUrl": "https://morbargig.github.io/iAgent/",
+    "kind": "agent",
+    "note": "Includes a mock response mode for development and demonstration."
   },
   {
-    "name": "Chrome 97 Simulator",
-    "category": "Developer tooling",
-    "stack": [
-      "Docker",
-      "Python",
-      "Selenium"
-    ],
-    "text": "A Docker-based environment for reproducing legacy browser compatibility issues, with visual access and automated session management.",
-    "sourceUrl": "https://github.com/morbargig/chrome-97-simulator",
-    "art": "browser",
-    "siteUrl": null
-  },
-  {
-    "name": "Microfrontend CV",
-    "category": "Frontend architecture",
+    "name": "trainees",
+    "category": "Data & application architecture",
+    "tagline": "Turn training results into a clearer picture.",
+    "text": "An Angular application organized around trainee data, analysis, and monitoring, supported by an Nx workspace and reusable frontend libraries.",
     "stack": [
       "Angular",
-      "React",
-      "Web Components"
+      "TypeScript",
+      "Nx",
+      "Reactive Forms"
     ],
-    "text": "A CV website exploring microfrontend architecture and the integration of multiple frontend technologies.",
-    "sourceUrl": "https://github.com/morbargig/CV-mfe-micro-front-end",
-    "art": "modules",
-    "siteUrl": "https://morbargig.github.io/CV-mfe-micro-front-end/"
+    "highlights": [
+      "Data, analysis, and monitor views",
+      "Shared dynamic form and table libraries",
+      "Workspace structure for reusable application code"
+    ],
+    "sourceUrl": "https://github.com/morbargig/trainees",
+    "siteUrl": "https://morbargig.github.io/trainees/",
+    "kind": "trainees"
   },
   {
-    "name": "FlowBolt / Base44",
-    "category": "AI app building · Fork",
-    "text": "An AI-powered web app builder with a React frontend and Python FastAPI backend. A fork of 88roy88/FlowBolt; full production deployment remains incomplete.",
+    "name": "Angular-CV",
+    "category": "Personal publishing",
+    "tagline": "One CV link. A professional presence that stays current.",
+    "text": "A responsive Angular website for presenting a CV through a permanent link, with Firebase-backed project configuration and a dedicated update interface.",
     "stack": [
-      "React",
+      "Angular",
       "TypeScript",
-      "FastAPI",
-      "PostgreSQL",
-      "Docker"
+      "Firebase"
     ],
-    "sourceUrl": "https://github.com/morbargig/Base44",
-    "siteUrl": null,
-    "upstreamUrl": "https://github.com/88roy88/FlowBolt"
+    "highlights": [
+      "Embedded PDF with direct document access",
+      "Responsive professional profile",
+      "Dedicated CV update interface"
+    ],
+    "sourceUrl": "https://github.com/morbargig/Angular-CV",
+    "siteUrl": "https://morbargig.github.io/Angular-CV/",
+    "kind": "cv"
+  },
+  {
+    "name": "Developer portfolio",
+    "category": "Design & frontend",
+    "tagline": "A focused home for engineering, projects, and teaching.",
+    "text": "This website brings together professional experience, selected applications, and teaching work in a fast, responsive page.",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "highlights": [
+      "Responsive layouts and accessible navigation",
+      "Project showcases with direct code and demo links",
+      "Lightweight static delivery through GitHub Pages"
+    ],
+    "sourceUrl": "https://github.com/morbargig/morbargig.github.io",
+    "siteUrl": "#main",
+    "kind": "portfolio"
   }
 ]
