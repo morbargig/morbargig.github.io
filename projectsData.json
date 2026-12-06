@@ -10,7 +10,8 @@
     ],
     "text": "A chatbot template bringing a React frontend, NestJS backend, and shared Nx workspace together.",
     "sourceUrl": "https://github.com/morbargig/iAgent",
-    "art": "chat"
+    "art": "chat",
+    "siteUrl": "https://morbargig.github.io/iAgent/"
   },
   {
     "name": "Chrome 97 Simulator",
@@ -22,7 +23,8 @@
     ],
     "text": "A Docker-based environment for reproducing legacy browser compatibility issues, with visual access and automated session management.",
     "sourceUrl": "https://github.com/morbargig/chrome-97-simulator",
-    "art": "browser"
+    "art": "browser",
+    "siteUrl": null
   },
   {
     "name": "Microfrontend CV",
@@ -34,20 +36,7 @@
     ],
     "text": "A CV website exploring microfrontend architecture and the integration of multiple frontend technologies.",
     "sourceUrl": "https://github.com/morbargig/CV-mfe-micro-front-end",
-    "art": "modules"
-  },
-  {
-    "name": "Practice, by building",
-    "category": "Teaching & open source",
-    "stack": [
-      "Python",
-      "JavaScript",
-      "HTML",
-      "CSS"
-    ],
-    "text": "Progressive programming exercises, from input and output to algorithms, alongside practical JavaScript and web fundamentals.",
-    "sourceUrl": "https://github.com/morbargig/python-practice",
-    "art": "code",
-    "extra": "https://github.com/morbargig/javascript-practice"
+    "art": "modules",
+    "siteUrl": "https://morbargig.github.io/CV-mfe-micro-front-end/"
   }
 ]
