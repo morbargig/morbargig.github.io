@@ -8,7 +8,7 @@
       "NestJS",
       "Nx"
     ],
-    "text": "A chatbot template bringing a React frontend, NestJS backend, and shared Nx workspace together.",
+    "text": "A full-stack chat application designed around streaming conversations, multilingual interfaces, and reusable services. React powers the interface; NestJS services handle conversation storage and response streaming.",
     "sourceUrl": "https://github.com/morbargig/iAgent",
     "art": "chat",
     "siteUrl": "https://morbargig.github.io/iAgent/"
@@ -38,5 +38,20 @@
     "sourceUrl": "https://github.com/morbargig/CV-mfe-micro-front-end",
     "art": "modules",
     "siteUrl": "https://morbargig.github.io/CV-mfe-micro-front-end/"
+  },
+  {
+    "name": "FlowBolt / Base44",
+    "category": "AI app building · Fork",
+    "text": "An AI-powered web app builder with a React frontend and Python FastAPI backend. A fork of 88roy88/FlowBolt; full production deployment remains incomplete.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "FastAPI",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "sourceUrl": "https://github.com/morbargig/Base44",
+    "siteUrl": null,
+    "upstreamUrl": "https://github.com/88roy88/FlowBolt"
   }
 ]
