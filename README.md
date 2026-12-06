@@ -1,22 +1,19 @@
-# Personal Portfolio
+# Mor Bargig — Portfolio
 
-[![Demo CountPages alpha](https://media.giphy.com/media/JRm3Wmar24FtnOGVdn/giphy.gif)](https://morbargig.github.io/)
+Personal website for Mor Bargig: full-stack engineering, technical leadership, DevOps, and teaching.
 
-### Pictures
+## Preview
 
-#### Landing page
+Run `python3 -m http.server 8000` from this directory and open http://localhost:8000.
 
-![alt text](https://raw.githubusercontent.com/morbargig/morbargig.github.io/master/images/readme/Screenshot%20(45).png)
+## Maintain
 
-#### My Skills
+The site is a buildless static page. Edit `index.html` to update content and styles. Featured projects are rendered directly in HTML so they remain accessible without JavaScript; keep `projectsData.json` synchronized when changing projects. Images live in `images/`. No package installation is required.
 
-![alt text](https://raw.githubusercontent.com/morbargig/morbargig.github.io/master/images/readme/Screenshot%20(46).png)
+## Deployment
 
-#### My Projects
+The repository is hosted with GitHub Pages. Preserve the repository's existing Pages configuration. The static page also works through the existing PHP entry point.
 
-![alt text](https://raw.githubusercontent.com/morbargig/morbargig.github.io/master/images/readme/Screenshot%20(47).png)
+## Accessibility
 
-#### Contact 
-
-![alt text](https://raw.githubusercontent.com/morbargig/morbargig.github.io/master/images/readme/Screenshot%20(48).png)
-
+Semantic landmarks, a skip link, keyboard focus indicators, responsive layouts, and reduced-motion support are included. Navigation and all project/contact links work without JavaScript.
